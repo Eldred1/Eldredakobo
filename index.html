@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigeria's 2026 Tax Reform: The Ultimate Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-red: #e74c3c;
+            --dark-red: #c0392b;
+            --accent-red: #ff6b6b;
+            --deep-black: #0a0a0a;
+            --soft-black: #1a1a1a;
+            --medium-black: #2c3e50;
+            --light-gray: #ecf0f1;
+            --gold: #f39c12;
+            --gold-light: #f1c40f;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(231, 76, 60, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(231, 76, 60, 0.6); }
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -1000px 0; }
+            100% { background-position: 1000px 0; }
+        }
+        
+        @keyframes slideInFromLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInFromRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes rotateGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.8;
+            color: var(--medium-black);
+            background: var(--deep-black);
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Cinematic Background */
+        .cinematic-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(231, 76, 60, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(243, 156, 18, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(231, 76, 60, 0.08) 0%, transparent 40%),
+                linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 100%);
+        }
+        
+        .floating-particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(231, 76, 60, 0.4);
+            border-radius: 50%;
+            animation: particleFloat 15s infinite ease-in-out;
+        }
+        
+        @keyframes particleFloat {
+            0%, 100% {
+                transform: translate(0, 0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translate(100px, -1000px);
+                opacity: 0;
+            }
+        }
+        
+        /* Progress Bar */
+        .progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            z-index: 10000;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--primary-red), var(--gold), var(--primary-red));
+            background-size: 200% 100%;
+            animation: shimmer 3s linear infinite;
+            box-shadow: 0 0 20px rgba(231, 76, 60, 0.8);
+            transition: width 0.1s ease;
+        }
+        
+        /* Container */
+        .main-container {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            box-shadow: 0 0 100px rgba(231, 76, 60, 0.3);
+        }
+        
+        /* Hero Section - Cinematic */
+        .hero-cinematic {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0a0a0a 0%, #2c3e50 50%, #0a0a0a 100%);
+        }
+        
+        .hero-cinematic::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    0deg,
+                    transparent,
+                    transparent 2px,
+                    rgba(231, 76, 60, 0.03) 2px,
+                    rgba(231, 76, 60, 0.03) 4px
+                );
+            animation: scanlines 8s linear infinite;
+        }
+        
+        @keyframes scanlines {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(20px); }
+        }
+        
+        .hero-content-wrapper {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 80px 40px;
+            max-width: 900px;
+        }
+        
+        .brand-stamp {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-size: 0.7em;
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            box-shadow: 
+                0 10px 40px rgba(231, 76, 60, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            animation: glow 3s ease-in-out infinite, float 6s ease-in-out infinite;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .hero-title-massive {
+            font-family: 'Playfair Display', serif;
+            font-size: 5em;
+            font-weight: 900;
+            color: white;
+            line-height: 1.1;
+            margin-bottom: 35px;
+            text-shadow: 
+                0 0 40px rgba(231, 76, 60, 0.5),
+                0 10px 30px rgba(0, 0, 0, 0.8);
+            letter-spacing: -2px;
+            animation: slideInFromLeft 1s ease-out;
+        }
+        
+        .hero-title-massive .highlight {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: inline-block;
+            animation: shimmer 3s linear infinite;
+            background-size: 200% 100%;
+        }
+        
+        .hero-subtitle-large {
+            font-size: 1.5em;
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 400;
+            margin-bottom: 50px;
+            line-height: 1.6;
+            animation: slideInFromRight 1s ease-out 0.3s both;
+        }
+        
+        .hero-meta-bar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            animation: fadeInScale 1s ease-out 0.6s both;
+        }
+        
+        .author-badge-premium {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px 35px;
+            border-radius: 60px;
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 
+                0 20px 60px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .author-badge-premium:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 30px 80px rgba(231, 76, 60, 0.4);
+            border-color: var(--primary-red);
+        }
+        
+        .author-avatar-3d {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--gold) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8em;
+            font-weight: 900;
+            color: white;
+            box-shadow: 
+                0 10px 30px rgba(231, 76, 60, 0.5),
+                inset 0 2px 4px rgba(255, 255, 255, 0.3);
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+        }
+        
+        .author-avatar-3d::after {
+            content: '✓';
+            position: absolute;
+            bottom: -5px;
+            right: -5px;
+            width: 28px;
+            height: 28px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.6em;
+            border: 3px solid var(--deep-black);
+            box-shadow: 0 4px 12px rgba(243, 156, 18, 0.6);
+        }
+        
+        .author-info-premium h4 {
+            color: white;
+            font-size: 1.1em;
+            font-weight: 700;
+            margin-bottom: 5px;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .author-info-premium p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9em;
+            margin: 0;
+        }
+        
+        .stat-pill {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50px;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95em;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+        }
+        
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translate(-50%, 0); }
+            50% { transform: translate(-50%, 15px); }
+        }
+        
+        .scroll-indicator span {
+            display: block;
+            width: 30px;
+            height: 50px;
+            border: 3px solid rgba(255, 255, 255, 0.4);
+            border-radius: 20px;
+            position: relative;
+        }
+        
+        .scroll-indicator span::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 10px;
+            background: white;
+            border-radius: 3px;
+            animation: scrollDown 2s infinite;
+        }
+        
+        @keyframes scrollDown {
+            0% { opacity: 0; top: 10px; }
+            50% { opacity: 1; }
+            100% { opacity: 0; top: 30px; }
+        }
+        
+        /* Article Content */
+        .article-body {
+            position: relative;
+            background: white;
+            padding: 100px 60px;
+        }
+        
+        /* Luxury Alert Box */
+        .alert-luxury {
+            position: relative;
+            background: linear-gradient(135deg, #fff9e6 0%, #fff3cd 100%);
+            border: none;
+            padding: 50px;
+            margin: 60px 0;
+            border-radius: 24px;
+            box-shadow: 
+                0 30px 80px rgba(243, 156, 18, 0.25),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            overflow: hidden;
+        }
+        
+        .alert-luxury::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+            background-size: 200% 100%;
+            animation: shimmer 3s linear infinite;
+        }
+        
+        .alert-luxury::after {
+            content: '⚠️';
+            position: absolute;
+            top: -35px;
+            left: 50px;
+            font-size: 4em;
+            background: white;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 
+                0 15px 50px rgba(243, 156, 18, 0.4),
+                inset 0 2px 4px rgba(255, 255, 255, 0.8);
+            border: 5px solid #fff9e6;
+        }
+        
+        .alert-luxury h3 {
+            color: #b8860b;
+            font-size: 2em;
+            margin-bottom: 20px;
+            margin-top: 30px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+        }
+        
+        .alert-luxury p {
+            color: #7d6608;
+            font-size: 1.15em;
+            line-height: 1.9;
+            margin: 0;
+        }
+        
+        /* Typography - Enhanced */
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--deep-black);
+            font-size: 3.2em;
+            margin-top: 100px;
+            margin-bottom: 40px;
+            font-weight: 900;
+            position: relative;
+            letter-spacing: -1px;
+        }
+        
+        h2::before {
+            content: '';
+            position: absolute;
+            left: -60px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px;
+            height: 80px;
+            background: linear-gradient(180deg, var(--primary-red), var(--gold));
+            border-radius: 4px;
+            box-shadow: 0 0 20px rgba(231, 76, 60, 0.4);
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 0;
+            width: 120px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-red), transparent);
+            border-radius: 3px;
+        }
+        
+        h3 {
+            color: var(--soft-black);
+            font-size: 2em;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            font-weight: 800;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        p {
+            font-size: 1.15em;
+            line-height: 2;
+            color: #3d3d3d;
+            margin-bottom: 25px;
+        }
+        
+        /* Stats Grid - 3D Cards */
+        .stats-3d-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            margin: 70px 0;
+            perspective: 1000px;
+        }
+        
+        .stat-card-3d {
+            position: relative;
+            background: linear-gradient(135deg, var(--soft-black) 0%, var(--medium-black) 100%);
+            padding: 50px 35px;
+            border-radius: 24px;
+            text-align: center;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+            box-shadow: 
+                0 20px 60px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+        
+        .stat-card-3d::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-red), var(--gold));
+        }
+        
+        .stat-card-3d::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(231, 76, 60, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .stat-card-3d:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 
+                0 40px 100px rgba(231, 76, 60, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+        
+        .stat-number-huge {
+            position: relative;
+            z-index: 2;
+            font-size: 4.5em;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-bottom: 20px;
+            font-family: 'Space Grotesk', sans-serif;
+            text-shadow: 0 10px 30px rgba(231, 76, 60, 0.3);
+        }
+        
+        .stat-label-elegant {
+            position: relative;
+            z-index: 2;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.05em;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+        
+        /* Key Insight - Premium */
+        .insight-premium {
+            position: relative;
+            background: linear-gradient(135deg, #e8f8f5 0%, #d5f4e6 100%);
+            padding: 50px;
+            margin: 60px 0;
+            border-radius: 24px;
+            box-shadow: 
+                0 30px 80px rgba(76, 175, 80, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            border: none;
+            overflow: hidden;
+        }
+        
+        .insight-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #27ae60, #2ecc71, #27ae60);
+            background-size: 200% 100%;
+            animation: shimmer 3s linear infinite;
+        }
+        
+        .insight-premium::after {
+            content: '💡';
+            position: absolute;
+            top: -35px;
+            right: 50px;
+            font-size: 4em;
+            background: white;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 
+                0 15px 50px rgba(76, 175, 80, 0.4),
+                inset 0 2px 4px rgba(255, 255, 255, 0.8);
+            border: 5px solid #e8f8f5;
+        }
+        
+        .insight-premium strong {
+            color: #1e7e34;
+            font-size: 1.4em;
+            display: block;
+            margin-bottom: 15px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+        }
+        
+        .insight-premium p {
+            color: #155724;
+            line-height: 1.9;
+            margin: 0;
+        }
+        
+        /* Warning - Premium */
+        .warning-premium {
+            position: relative;
+            background: linear-gradient(135deg, #ffe6e6 0%, #ffd4d4 100%);
+            padding: 50px;
+            margin: 60px 0;
+            border-radius: 24px;
+            box-shadow: 
+                0 30px 80px rgba(244, 67, 54, 0.25),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            border: none;
+            overflow: hidden;
+        }
+        
+        .warning-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #e74c3c, #c0392b, #e74c3c);
+            background-size: 200% 100%;
+            animation: shimmer 3s linear infinite;
+        }
+        
+        .warning-premium::after {
+            content: '🚨';
+            position: absolute;
+            top: -35px;
+            right: 50px;
+            font-size: 4em;
+            background: white;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 
+                0 15px 50px rgba(244, 67, 54, 0.4),
+                inset 0 2px 4px rgba(255, 255, 255, 0.8);
+            border: 5px solid #ffe6e6;
+        }
+        
+        .warning-premium strong {
+            color: #c0392b;
+            font-size: 1.4em;
+            display: block;
+            margin-bottom: 15px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+        }
+        
+        .warning-premium p {
+            color: #721c24;
+            line-height: 1.9;
+        }
+        
+        /* Lists - Enhanced */
+        ul, ol {
+            margin: 35px 0 35px 35px;
+        }
+        
+        li {
+            margin-bottom: 20px;
+            padding-left: 15px;
+            font-size: 1.1em;
+            line-height: 1.9;
+            position: relative;
+        }
+        
+        ul li::before {
+            content: '◆';
+            color: var(--primary-red);
+            font-size: 1em;
+            position: absolute;
+            left: -20px;
+            top: 3px;
+        }
+        
+        /* Table - Luxury Design */
+        .table-luxury {
+            margin: 60px 0;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 
+                0 30px 80px rgba(0, 0, 0, 0.15),
+                0 0 0 1px rgba(0, 0, 0, 0.05);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        thead {
+            background: linear-gradient(135deg, var(--soft-black) 0%, var(--medium-black) 100%);
+        }
+        
+        th {
+            color: white;
+            padding: 25px 30px;
+            text-align: left;
+            font-weight: 700;
+            font-size: 0.95em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Space Grotesk', sans-serif;
+            border-bottom: 3px solid var(--primary-red);
+        }
+        
+        td {
+            padding: 25px 30px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 1.05em;
+            background: white;
+            transition: all 0.3s ease;
+        }
+        
+        tbody tr:hover td {
+            background: #fff9e6;
+            transform: scale(1.01);
+        }
+        
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+        
+        /* Timeline - Luxury */
+        .timeline-luxury {
+            position: relative;
+            padding-left: 70px;
+            margin: 70px 0;
+        }
+        
+        .timeline-luxury::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 6px;
+            background: linear-gradient(180deg, var(--primary-red), var(--gold));
+            border-radius: 3px;
+            box-shadow: 0 0 20px rgba(231, 76, 60, 0.4);
+        }
+        
+        .timeline-item-luxury {
+            position: relative;
+            margin-bottom: 60px;
+        }
+        
+        .timeline-item-luxury::before {
+            content: '';
+            position: absolute;
+            left: -78px;
+            top: 12px;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: white;
+            border: 6px solid var(--primary-red);
+            box-shadow: 
+                0 0 0 8px rgba(231, 76, 60, 0.15),
+                0 5px 15px rgba(231, 76, 60, 0.4);
+            z-index: 2;
+        }
+        
+        .timeline-date-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-red), var(--gold));
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.4);
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .timeline-card {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 
+                0 20px 60px rgba(0, 0, 0, 0.08),
+                0 0 0 1px rgba(0, 0, 0, 0.05);
+            border-left: 5px solid var(--primary-red);
+            transition: all 0.4s ease;
+        }
+        
+        .timeline-card:hover {
+            transform: translateX(15px);
+            box-shadow: 0 30px 80px rgba(231, 76, 60, 0.15);
+        }
+        
+        .timeline-card h4 {
+            color: var(--deep-black);
+            font-size: 1.4em;
+            margin-bottom: 12px;
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .timeline-card p {
+            margin: 0;
+            color: #5a5a5a;
+        }
+        
+        /* Checklist - Luxury */
+        .checklist-luxury {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 50px;
+            border-radius: 24px;
+            margin: 60px 0;
+            box-shadow: 
+                0 30px 80px rgba(0, 0, 0, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        }
+        
+        .checklist-luxury h3 {
+            margin-top: 0;
+            margin-bottom: 35px;
+            color: var(--deep-black);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .checklist-item-luxury {
+            display: flex;
+            align-items: start;
+            gap: 20px;
+            margin-bottom: 25px;
+            padding: 25px;
+            background: white;
+            border-radius: 16px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .checklist-item-luxury:hover {
+            transform: translateX(15px) scale(1.02);
+            box-shadow: 0 15px 50px rgba(231, 76, 60, 0.15);
+        }
+        
+        .check-icon {
+            width: 35px;
+            height: 35px;
+            min-width: 35px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-red), var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 900;
+            font-size: 1.2em;
+            box-shadow: 
+                0 8px 25px rgba(231, 76, 60, 0.4),
+                inset 0 2px 4px rgba(255, 255, 255, 0.3);
+        }
+        
+        .checklist-item-luxury strong {
+            color: var(--soft-black);
+            font-weight: 700;
+        }
+        
+        /* Pullquote - Cinematic */
+        .pullquote-cinematic {
+            position: relative;
+            background: linear-gradient(135deg, var(--soft-black) 0%, var(--medium-black) 100%);
+            color: white;
+            padding: 80px 60px;
+            margin: 80px 0;
+            border-radius: 24px;
+            font-size: 1.8em;
+            font-style: italic;
+            line-height: 1.7;
+            box-shadow: 
+                0 40px 100px rgba(0, 0, 0, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+        
+        .pullquote-cinematic::before {
+            content: '"';
+            position: absolute;
+            top: -30px;
+            left: 40px;
+            font-size: 12em;
+            color: var(--primary-red);
+            font-family: Georgia, serif;
+            line-height: 1;
+            opacity: 0.15;
+        }
+        
+        .pullquote-cinematic::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary-red), var(--gold));
+        }
+        
+        /* Divider - Artistic */
+        .divider-artistic {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 80px 0;
+            position: relative;
+        }
+        
+        .divider-artistic::before,
+        .divider-artistic::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--primary-red), transparent);
+        }
+        
+        .divider-artistic span {
+            padding: 0 30px;
+            font-size: 2em;
+            color: var(--primary-red);
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        /* Footer - Luxury */
+        .footer-luxury {
+            background: linear-gradient(135deg, var(--deep-black) 0%, var(--soft-black) 50%, var(--deep-black) 100%);
+            color: white;
+            padding: 80px 60px;
+        }
+        
+        .author-bio-luxury {
+            display: flex;
+            gap: 40px;
+            align-items: start;
+            margin-bottom: 60px;
+        }
+        
+        .author-avatar-huge {
+            width: 140px;
+            height: 140px;
+            min-width: 140px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--gold) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5em;
+            font-weight: 900;
+            color: white;
+            box-shadow: 
+                0 30px 80px rgba(231, 76, 60, 0.5),
+                inset 0 4px 8px rgba(255, 255, 255, 0.3);
+            border: 5px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+        }
+        
+        .author-avatar-huge::after {
+            content: '✓';
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            width: 40px;
+            height: 40px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.5em;
+            border: 4px solid var(--deep-black);
+            box-shadow: 0 8px 25px rgba(243, 156, 18, 0.6);
+        }
+        
+        .author-details-luxury h3 {
+            color: white;
+            font-size: 2.2em;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .author-details-luxury p {
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.9;
+            margin-bottom: 30px;
+            font-size: 1.05em;
+        }
+        
+        .social-links-luxury {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .social-link-luxury {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 30px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .social-link-luxury:hover {
+            background: linear-gradient(135deg, var(--primary-red), var(--gold));
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 60px rgba(231, 76, 60, 0.5);
+            border-color: transparent;
+        }
+        
+        .disclaimer-luxury {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95em;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.8;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-title-massive {
+                font-size: 2.5em;
+            }
+            
+            .hero-subtitle-large {
+                font-size: 1.2em;
+            }
+            
+            .article-body {
+                padding: 60px 30px;
+            }
+            
+            h2 {
+                font-size: 2em;
+            }
+            
+            h2::before {
+                left: -30px;
+                height: 50px;
+            }
+            
+            .author-bio-luxury {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .timeline-luxury {
+                padding-left: 40px;
+            }
+            
+            .timeline-item-luxury::before {
+                left: -50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cinematic Background -->
+    <div class="cinematic-bg"></div>
+    
+    <!-- Floating Particles -->
+    <div class="floating-particles">
+        <div class="particle" style="left: 10%; animation-delay: 0s;"></div>
+        <div class="particle" style="left: 20%; animation-delay: 2s;"></div>
+        <div class="particle" style="left: 30%; animation-delay: 4s;"></div>
+        <div class="particle" style="left: 40%; animation-delay: 1s;"></div>
+        <div class="particle" style="left: 50%; animation-delay: 3s;"></div>
+        <div class="particle" style="left: 60%; animation-delay: 5s;"></div>
+        <div class="particle" style="left: 70%; animation-delay: 2.5s;"></div>
+        <div class="particle" style="left: 80%; animation-delay: 4.5s;"></div>
+        <div class="particle" style="left: 90%; animation-delay: 1.5s;"></div>
+    </div>
+    
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    
+    <div class="main-container">
+        <!-- Hero Section -->
+        <section class="hero-cinematic">
+            <div class="hero-content-wrapper">
+                <span class="brand-stamp">📊 Business Intelligence Report</span>
+                
+                <h1 class="hero-title-massive">
+                    Nigeria's <span class="highlight">2026</span> Tax Reform
+                </h1>
+                
+                <p class="hero-subtitle-large">
+                    The Ultimate Guide for Business Owners: Understanding, Preparing, and Thriving Under the New Tax Framework
+                </p>
+                
+                <div class="hero-meta-bar">
+                    <div class="author-badge-premium">
+                        <div class="author-avatar-3d">EA</div>
+                        <div class="author-info-premium">
+                            <h4>Eldred Akobo</h4>
+                            <p>CEO, Sifon 360</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-pill">
+                        ⏱️ <span>18 min read</span>
+                    </div>
+                    
+                    <div class="stat-pill">
+                        📅 <span>Dec 2024</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+        <!-- Article Body -->
+        <article class="article-body">
+            <div class="alert-luxury">
+                <h3>Critical Timeline Alert</h3>
+                <p><strong>Nigeria's comprehensive tax reform takes full effect in January 2026.</strong> Business owners have less than 12 months to understand the changes, restructure operations, and ensure full compliance. The cost of ignorance could run into millions of naira in penalties and lost opportunities.</p>
+            </div>
+
+            <p>Nigeria's tax system is undergoing its most significant transformation in decades. The 2026 Tax Reform, officially effective from January 1, 2026, represents a fundamental shift in how businesses will report income, calculate tax obligations, and maintain compliance with federal revenue authorities.</p>
+
+            <p>Whether you operate a small enterprise in Lagos, manage a mid-sized manufacturing company in Kano, or lead a multinational corporation with Nigerian operations, these changes will directly impact your bottom line, operational procedures, and strategic planning.</p>
+
+            <p>This comprehensive guide breaks down everything you need to know about the reform, why it matters to your business, and most importantly, how to prepare effectively.</p>
+
+            <div class="divider-artistic">
+                <span>✦</span>
+            </div>
+
+            <h2>Why This Reform Is Happening Now</h2>
+
+            <p>Nigeria's tax system has long been criticized for its complexity, inefficiency, and susceptibility to manipulation. The government has identified several critical issues that the 2026 reform aims to address:</p>
+
+            <div class="stats-3d-grid">
+                <div class="stat-card-3d">
+                    <span class="stat-number-huge">6%</span>
+                    <span class="stat-label-elegant">Nigeria's tax-to-GDP ratio (one of the lowest globally)</span>
+                </div>
+                <div class="stat-card-3d">
+                    <span class="stat-number-huge">60%</span>
+                    <span class="stat-label-elegant">Estimated revenue loss from tax evasion and avoidance annually</span>
+                </div>
+                <div class="stat-card-3d">
+                    <span class="stat-number-huge">3x</span>
+                    <span class="stat-label-elegant">Target increase in tax collection efficiency by 2028</span>
+                </div>
+            </div>
+
+            <h3>Key Drivers Behind the Reform</h3>
+
+            <ol>
+                <li><strong>Revenue Diversification:</strong> Reducing dependence on oil revenues and building a sustainable tax base from the non-oil sector.</li>
+                <li><strong>Economic Modernization:</strong> Bringing Nigeria's tax framework in line with international best practices and digital economy realities.</li>
+                <li><strong>Compliance Simplification:</strong> Streamlining processes to make it easier for honest businesses to comply while making it harder for bad actors to evade.</li>
+                <li><strong>Infrastructure Funding:</strong> Generating sustainable revenue to fund critical infrastructure projects without excessive foreign borrowing.</li>
+                <li><strong>Digital Integration:</strong> Leveraging technology to create transparency and reduce human interference in tax administration.</li>
+            </ol>
+
+            <div class="divider-artistic">
+                <span>✦</span>
+            </div>
+
+            <h2>Major Changes in the 2026 Tax Reform Framework</h2>
+
+            <h3>1. Revised Corporate Income Tax (CIT) Structure</h3>
+
+            <p>The Companies Income Tax Act (CITA) undergoes significant modifications that will affect how businesses calculate and remit corporate taxes.</p>
+
+            <div class="table-luxury">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Business Category</th>
+                            <th>Previous Rate</th>
+                            <th>New 2026 Rate</th>
+                            <th>Impact</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Large Corporations (>₦100M turnover)</td>
+                            <td>30%</td>
+                            <td>28%</td>
+                            <td>2% reduction</td>
+                        </tr>
+                        <tr>
+                            <td>Medium Enterprises (₦25M-₦100M)</td>
+                            <td>30%</td>
+                            <td>20%</td>
+                            <td>10% reduction</td>
+                        </tr>
+                        <tr>
+                            <td>Small Businesses (<₦25M)</td>
+                            <td>Varies</td>
+                            <td>Tiered: 0-15%</td>
+                            <td>Significant relief</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="insight-premium">
+                <strong>Key Insight:</strong>
+                <p>While headline rates appear reduced for most categories, the reform simultaneously eliminates or restricts numerous deductions and allowances that businesses previously relied upon. The net effect on your actual tax burden depends on your specific business model and current deduction usage.</p>
+            </div>
+
+            <h3>2. Enhanced Personal Income Tax (PIT) Requirements</h3>
+
+            <p>PAYE (Pay As You Earn) administration becomes more stringent with real-time reporting requirements:</p>
+
+            <ul>
+                <li><strong>Monthly Digital Filing:</strong> Employers must file PAYE returns digitally within 10 days of month-end (previously 21 days)</li>
+                <li><strong>Employee-Level Reporting:</strong> Detailed reporting on each employee's income, deductions, and remittances required</li>
+                <li><strong>Automated Reconciliation:</strong> Tax authorities will automatically cross-check employer filings against employee tax records</li>
+                <li><strong>Withholding Penalties:</strong> Non-compliance penalties increase from 10% to 25% of tax due, plus interest</li>
+            </ul>
+
+            <h3>3. Digital Services Tax (DST) Implementation</h3>
+
+            <p>A completely new tax category targeting the digital economy:</p>
+
+            <div class="insight-premium">
+                <strong>Who This Affects:</strong>
+                <ul style="margin-bottom: 0;">
+                    <li>E-commerce platforms and online marketplaces</li>
+                    <li>Digital advertising services</li>
+                    <li>Streaming services (audio, video, gaming)</li>
+                    <li>Social media platforms with Nigerian users</li>
+                    <li>Cloud computing and SaaS providers</li>
+                    <li>Online freelancing and gig platforms</li>
+                </ul>
+            </div>
+
+            <p><strong>DST Rate:</strong> 6% on gross revenue from Nigerian users, regardless of physical presence in Nigeria.</p>
+
+            <h3>4. Value Added Tax (VAT) Changes</h3>
+
+            <p>Nigeria's VAT system sees substantial modifications:</p>
+
+            <ul>
+                <li><strong>Rate Adjustment:</strong> Standard VAT rate increases from 7.5% to 10% (with exemptions for essential goods and services)</li>
+                <li><strong>Threshold Lowering:</strong> VAT registration threshold drops from ₦25 million to ₦10 million annual turnover</li>
+                <li><strong>Reverse Charge Mechanism:</strong> Extended to more service categories, particularly professional and technical services</li>
+                <li><strong>Real-Time Reporting:</strong> Monthly VAT returns must be filed electronically within 21 days</li>
+                <li><strong>E-Invoicing:</strong> Mandatory electronic invoicing for VAT-registered businesses by mid-2026</li>
+            </ul>
+
+            <div class="warning-premium">
+                <strong>⚠️ Critical Compliance Note:</strong>
+                <p>The VAT changes have the shortest implementation timeline. Businesses must update their accounting systems, invoice templates, and pricing structures before January 1, 2026. There will be no grace period.</p>
+            </div>
+
+            <h3>5. Withholding Tax (WHT) Expansion</h3>
+
+            <p>Withholding tax obligations expand to cover more transaction types and enforce stricter remittance timelines:</p>
+
+            <ul>
+                <li>WHT on professional services increases from 5% to 7.5%</li>
+                <li>New WHT category for cryptocurrency transactions (10%)</li>
+                <li>Rental income WHT standardized at 10% (previously varied)</li>
+                <li>Director fees and board sitting allowances now subject to 10% WHT</li>
+                <li>Remittance deadline shortened from 30 days to 14 days after transaction</li>
+            </ul>
+
+            <h3>6. Industry-Specific Incentives and Exemptions</h3>
+
+            <p>While increasing the overall tax net, the reform introduces targeted incentives for strategic sectors:</p>
+
+            <div class="table-luxury">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sector</th>
+                            <th>Incentive Type</th>
+                            <th>Benefit Period</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Renewable Energy</td>
+                            <td>Tax holiday + capital allowances</td>
+                            <td>5-7 years</td>
+                        </tr>
+                        <tr>
+                            <td>Technology & Innovation</td>
+                            <td>Reduced CIT rate (15%)</td>
+                            <td>First 5 years</td>
+                        </tr>
+                        <tr>
+                            <td>Agriculture & Agro-Processing</td>
+                            <td>0% VAT + capital allowances</td>
+                            <td>Ongoing</td>
+                        </tr>
+                        <tr>
+                            <td>Manufacturing</td>
+                            <td>Accelerated capital allowances</td>
+                            <td>3 years</td>
+                        </tr>
+                        <tr>
+                            <td>Education & Healthcare</td>
+                            <td>VAT exemption + reduced CIT</td>
+                            <td>Ongoing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="divider-artistic">
+                <span>✦</span>
+            </div>
+
+            <h2>How These Changes Will Impact Your Business</h2>
+
+            <h3>Operational Impact</h3>
+
+            <div class="checklist-luxury">
+                <h3>Immediate Operational Changes Required:</h3>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Update accounting software</strong> to accommodate new tax categories and rates</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Implement digital filing capabilities</strong> for real-time reporting</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Revise pricing strategies</strong> to reflect new VAT and tax structures</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Train finance teams</strong> on new compliance requirements</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Review and restructure employment contracts</strong> for PAYE compliance</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Establish internal audit mechanisms</strong> to prevent non-compliance</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Update supplier and customer contracts</strong> to reflect new withholding obligations</div>
+                </div>
+            </div>
+
+            <h3>Financial Impact</h3>
+
+            <p>The net financial effect varies significantly based on your business characteristics:</p>
+
+            <p><strong>Likely to Pay More Tax:</strong></p>
+            <ul>
+                <li>Service-based businesses heavily reliant on allowances and deductions</li>
+                <li>Digital platforms previously operating in regulatory grey areas</li>
+                <li>Professional services firms (consulting, legal, accounting)</li>
+                <li>Companies with complex ownership structures designed for tax efficiency</li>
+            </ul>
+
+            <p><strong>May Pay Less Tax:</strong></p>
+            <ul>
+                <li>Manufacturing companies eligible for capital allowances</li>
+                <li>Technology startups qualifying for innovation incentives</li>
+                <li>Agriculture and agro-processing businesses</li>
+                <li>SMEs with turnover under ₦100 million</li>
+            </ul>
+
+            <div class="pullquote-cinematic">
+                The businesses that will thrive are those that view compliance as strategic opportunity, not just obligation.
+            </div>
+
+            <h3>Strategic Impact</h3>
+
+            <p>Beyond immediate operational and financial changes, the reform requires strategic business adjustments:</p>
+
+            <ol>
+                <li><strong>Business Structure Review:</strong> Many companies will need to reassess whether their current corporate structure remains tax-efficient under the new rules.</li>
+                
+                <li><strong>Supply Chain Optimization:</strong> Withholding tax changes may affect supplier relationships and payment terms, requiring supply chain restructuring.</li>
+                
+                <li><strong>Pricing Strategy:</strong> VAT increases and digital service taxes necessitate careful pricing adjustments to maintain profitability without losing market share.</li>
+                
+                <li><strong>Expansion Planning:</strong> Sector-specific incentives may influence decisions about diversification or geographic expansion.</li>
+                
+                <li><strong>Technology Investment:</strong> Digital compliance requirements make investment in financial technology non-negotiable.</li>
+            </ol>
+
+            <div class="divider-artistic">
+                <span>✦</span>
+            </div>
+
+            <h2>Compliance Requirements: What You Must Do</h2>
+
+            <h3>Mandatory Registration and Documentation</h3>
+
+            <p>All businesses must complete several registration and documentation requirements before January 2026:</p>
+
+            <div class="timeline-luxury">
+                <div class="timeline-item-luxury">
+                    <span class="timeline-date-badge">📅 By August 2025</span>
+                    <div class="timeline-card">
+                        <h4>Tax Identification Number (TIN) Verification</h4>
+                        <p>Confirm your TIN is active and correctly linked to all business registrations. Update corporate information on the Federal Inland Revenue Service (FIRS) portal.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item-luxury">
+                    <span class="timeline-date-badge">📅 By September 2025</span>
+                    <div class="timeline-card">
+                        <h4>Digital Platform Registration</h4>
+                        <p>Register on the new FIRS digital compliance platform. Set up organizational profiles, user access controls, and integration with accounting systems.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item-luxury">
+                    <span class="timeline-date-badge">📅 By October 2025</span>
+                    <div class="timeline-card">
+                        <h4>Sector-Specific Compliance</h4>
+                        <p>If operating in sectors with special incentives or requirements (digital services, manufacturing, etc.), complete sector-specific registrations and documentation.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item-luxury">
+                    <span class="timeline-date-badge">📅 By November 2025</span>
+                    <div class="timeline-card">
+                        <h4>Staff Training Completion</h4>
+                        <p>Complete mandatory tax compliance training for finance staff, available through FIRS-certified providers.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item-luxury">
+                    <span class="timeline-date-badge">📅 By December 2025</span>
+                    <div class="timeline-card">
+                        <h4>Systems Testing</h4>
+                        <p>Complete end-to-end testing of digital filing systems, electronic invoicing, and automated compliance reporting.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Ongoing Compliance Obligations</h3>
+
+            <p>From January 2026, businesses face more frequent and detailed reporting requirements:</p>
+
+            <div class="table-luxury">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Obligation</th>
+                            <th>Frequency</th>
+                            <th>Deadline</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>PAYE Returns</td>
+                            <td>Monthly</td>
+                            <td>10 days after month-end</td>
+                        </tr>
+                        <tr>
+                            <td>VAT Returns</td>
+                            <td>Monthly</td>
+                            <td>21 days after month-end</td>
+                        </tr>
+                        <tr>
+                            <td>WHT Returns</td>
+                            <td>Monthly</td>
+                            <td>21 days after month-end</td>
+                        </tr>
+                        <tr>
+                            <td>Digital Services Tax</td>
+                            <td>Monthly</td>
+                            <td>15 days after month-end</td>
+                        </tr>
+                        <tr>
+                            <td>CIT Estimates</td>
+                            <td>Quarterly</td>
+                            <td>15 days after quarter-end</td>
+                        </tr>
+                        <tr>
+                            <td>Annual CIT Returns</td>
+                            <td>Annually</td>
+                            <td>6 months after year-end</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="divider-artistic">
+                <span>✦</span>
+            </div>
+
+            <h2>Penalties for Non-Compliance: The Real Cost</h2>
+
+            <p>The 2026 reform substantially increases penalties for non-compliance, reflecting the government's commitment to enforcement:</p>
+
+            <h3>Financial Penalties</h3>
+
+            <ul>
+                <li><strong>Late Filing:</strong> ₦50,000 for first month, ₦25,000 for subsequent months (previously ₦10,000/month)</li>
+                <li><strong>Late Payment:</strong> 10% of tax due immediately, plus 2% interest per month (previously 5% + 1% monthly)</li>
+                <li><strong>Understatement of Income:</strong> 25% of additional tax due (previously 10%)</li>
+                <li><strong>Failure to Register:</strong> ₦500,000 plus 25% of tax due (previously ₦100,000)</li>
+                <li><strong>Incorrect Information:</strong> ₦250,000 per return (previously ₦50,000)</li>
+            </ul>
+
+            <h3>Criminal Penalties</h3>
+
+            <p>For serious or repeated offenses, the reform introduces criminal liability:</p>
+
+            <ul>
+                <li>Tax evasion exceeding ₦10 million: Up to 3 years imprisonment</li>
+                <li>Fraudulent claims or deliberate misrepresentation: Up to 5 years imprisonment</li>
+                <li>Obstruction of tax officials: Up to 2 years imprisonment</li>
+                <li>Directors and officers can be held personally liable for corporate violations</li>
+            </ul>
+
+            <div class="warning-premium">
+                <strong>⚠️ New Enforcement Powers:</strong>
+                <p>Tax authorities gain expanded powers including account freezing, asset seizure, and business closure orders for serious non-compliance. Appeals processes exist but require full payment of disputed amounts upfront.</p>
+            </div>
+
+            <div class="divider-artistic">
+                <span>✦</span>
+            </div>
+
+            <h2>Strategic Preparation: Your Action Plan</h2>
+
+            <h3>Phase 1: Assessment (Now - August 2025)</h3>
+
+            <div class="checklist-luxury">
+                <h3>Critical Assessment Actions:</h3>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Tax Position Analysis:</strong> Calculate your exposure under new rules vs. current position. Identify areas of increased burden and potential savings.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>System Readiness Audit:</strong> Evaluate whether current accounting and ERP systems can handle new reporting requirements. Identify upgrade or replacement needs.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Knowledge Gap Assessment:</strong> Identify training needs among finance, operations, and executive teams.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Documentation Review:</strong> Audit current tax documentation, contracts, and corporate structure for compliance with new requirements.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>External Advisory Engagement:</strong> Retain qualified tax consultants familiar with the new framework to provide specialized guidance.</div>
+                </div>
+            </div>
+
+            <h3>Phase 2: Implementation (September - November 2025)</h3>
+
+            <div class="checklist-luxury">
+                <h3>Implementation Priorities:</h3>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Technology Deployment:</strong> Implement required software upgrades, digital filing systems, and e-invoicing capabilities.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Process Redesign:</strong> Restructure internal workflows to accommodate new reporting frequencies and requirements.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Team Training:</strong> Complete comprehensive training programs for all staff involved in tax compliance.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Pricing Adjustments:</strong> Finalize and communicate pricing changes resulting from tax restructuring.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Stakeholder Communication:</strong> Inform suppliers, customers, and partners about changes affecting business relationships.</div>
+                </div>
+            </div>
+
+            <h3>Phase 3: Testing and Refinement (December 2025)</h3>
+
+            <div class="checklist-luxury">
+                <h3>Pre-Launch Activities:</h3>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>End-to-End Testing:</strong> Run complete filing simulations using real business data.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Integration Verification:</strong> Confirm seamless data flow between operational systems and tax filing platforms.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Contingency Planning:</strong> Develop backup processes for system failures or technical issues.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Documentation Completion:</strong> Finalize all procedural documentation, training materials, and compliance checklists.</div>
+                </div>
+                <div class="checklist-item-luxury">
+                    <div class="check-icon">✓</div>
+                    <div><strong>Advisory Review:</strong> Have external tax advisors review your readiness and sign off on compliance posture.</div>
+                </div>
+            </div>
+
+            <div class="divider-artistic">
+                <span>✦</span>
+            </div>
+
+            <h2>Conclusion: The Time to Act Is Now</h2>
+
+            <p>Nigeria's 2026 Tax Reform represents the most comprehensive change to the country's tax system in a generation. While the transition will be challenging, it's also necessary and ultimately beneficial for building a sustainable, transparent, and efficient tax administration.</p>
+
+            <p>The businesses that will thrive are those that:</p>
+
+            <ol>
+                <li><strong>Start preparing immediately</strong> rather than waiting for deadlines</li>
+                <li><strong>Invest in understanding</strong> the changes deeply, not superficially</li>
+                <li><strong>View compliance as strategic</strong> opportunity, not just obligation</li>
+                <li><strong>Seek expert guidance</strong> while building internal capability</li>
+                <li><strong>Embrace the digital transformation</strong> that comes with modern tax administration</li>
+            </ol>
+
+            <p>The question is not whether you'll adapt to the new framework—you must. The question is whether you'll do so proactively, gaining competitive advantage, or reactively, paying the price of unpreparedness.</p>
+
+            <div class="insight-premium">
+                <strong>Critical Next Step:</strong>
+                <p>Within the next 30 days, complete a comprehensive assessment of your current tax position and readiness for the 2026 requirements. This assessment should identify gaps, quantify financial impacts, and establish a detailed preparation roadmap. The earlier you start, the better positioned you'll be.</p>
+            </div>
+        </article>
+
+        <!-- Footer -->
+        <footer class="footer-luxury">
+            <div class="author-bio-luxury">
+                <div class="author-avatar-huge">EA</div>
+                <div class="author-details-luxury">
+                    <h3>About the Author</h3>
+                    <p>Eldred Akobo is a Next-Gen HR Professional and CEO of Sifon 360, driven by a passion for innovation and business leadership. He holds degrees in Human Resources Management and Business Management from Aston University, along with certifications in Disruptive Strategy, Digital Marketing Strategy, and Negotiation Mastery from Harvard Business School Online. Eldred is an International Student Ambassador and actively shapes work without borders through his involvement with YNG London.</p>
+                    
+                    <div class="social-links-luxury">
+                        <a href="mailto:eldredakobo@gmail.com" class="social-link-luxury">
+                            📧 Email
+                        </a>
+                        <a href="https://linkedin.com/in/eldredakobo" class="social-link-luxury" target="_blank">
+                            💼 LinkedIn
+                        </a>
+                        <a href="https://instagram.com/eldredakobo" class="social-link-luxury" target="_blank">
+                            📱 Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="disclaimer-luxury">
+                <p><strong>Disclaimer:</strong> This article provides general information and should not be construed as specific tax advice. Consult qualified tax professionals for advice tailored to your specific circumstances.</p>
+                <p style="margin-top: 15px;">© 2024 Eldred Akobo. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Scroll Progress Bar
+        window.addEventListener('scroll', function() {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0) scale(1)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('h2, h3, .stat-card-3d, .timeline-item-luxury, .checklist-luxury, .insight-premium, .warning-premium, .alert-luxury, .table-luxury, .pullquote-cinematic').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(50px) scale(0.95)';
+            el.style.transition = 'all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            observer.observe(el);
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add parallax effect to hero
+        window.addEventListener('scroll', function() {
+            const hero = document.querySelector('.hero-cinematic');
+            const scrolled = window.pageYOffset;
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+    </script>
+</body>
+</html>
